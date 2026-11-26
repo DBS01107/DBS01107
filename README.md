@@ -55,4 +55,4 @@ A full-stack platform that orchestrates security scanners, enriches findings wit
 ###  Connect
 
 - Email: devangsonawane.physics007@gmail.com  
-- LinkedIn: https://www.linkedin.com/in/devang-sonawane-73925a1b4
+
